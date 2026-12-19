@@ -14,11 +14,11 @@ Transformando dados em decisões, um projeto de cada vez.
 
 ## Sobre mim
 
-**Caique Rodrigues** é estudante de **Ciência de Dados e Inteligência Artificial (Anhanguera)**, com base em **Ciência da Computação (FAM)**, e busca a primeira oportunidade de estágio em Dados/BI.
+Sou estudante de **Ciência de Dados e Inteligência Artificial (Anhanguera)**, com base em **Ciência da Computação (FAM)**, e busco minha primeira oportunidade de estágio em Dados/BI.
 
-Foram mais de 5 anos em atendimento, suporte técnico e operações em empresas globais de tecnologia. Na experiência mais recente, já trabalhava com análise de dados na prática: desempenho de campanhas no Gerenciador de Anúncios, métricas como cliques no link, CTR e CTAs, leitura de testes A/B, sugestões de melhoria de criativos e segmentação, configuração de Pixel e resolução de problemas de integração de APIs.
+Tenho mais de 5 anos de experiência em atendimento, suporte técnico e operações em empresas globais de tecnologia. Na minha experiência mais recente, já trabalhava com análise de dados na prática: desempenho de campanhas no Gerenciador de Anúncios, métricas como cliques no link, CTR e CTAs, leitura de testes A/B, sugestões de melhoria de criativos e segmentação, configuração de Pixel e resolução de problemas de integração de APIs.
 
-Hoje estudo e construo projetos com **SQL Server (T-SQL), MySQL, Power BI, Excel e fundamentos de Python**, sempre documentando o processo e os insights no README de cada repositório. Inglês fluente.
+Hoje estudo e construo projetos com **SQL Server (T-SQL), MySQL, Power BI, Excel e fundamentos de Python**, sempre documentando o processo e os insights no README de cada repositório. Tenho inglês fluente.
 
 Meu objetivo é simples: conquistar um estágio em Dados/BI e crescer analisando dados de verdade.
 
