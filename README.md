@@ -1,6 +1,6 @@
 <div align="center">
 
-![Caique Rodrigues: Análise de Dados](banner.png?v=2)
+![Caique Rodrigues: Análise de Dados](banner-teal.png)
 
 # Olá, eu sou o Caique Rodrigues
 
